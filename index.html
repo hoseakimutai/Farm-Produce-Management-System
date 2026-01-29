@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Farm Produce Market System</title>
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+<header>
+<h1>🌾 Farm Produce Market System</h1>
+</header>
+
+<section id="home" style="display:block">
+ <h2>Login</h2>
+ <input id="email" placeholder="email"><br>
+ <input id="password" type="password" placeholder="password"><br>
+ <select id="role">
+   <option>buyer</option>
+   <option>farmer</option>
+   <option>admin</option>
+ </select><br><br>
+ <button onclick="login()">Login</button>
+</section>
+
+
+<section id="farmer">
+ <h2>👨‍🌾 Farmer Dashboard</h2>
+ <input id="pname" placeholder="Produce name"><br>
+ <input id="pprice" placeholder="Price"><br>
+ <input id="pqty" placeholder="Quantity"><br>
+ <input type="file" id="pimg"><br><br>
+ <button onclick="upload()">Upload Produce</button><br><br>
+ <button onclick="logout()">Logout</button>
+</section>
+
+
+<section id="buyer">
+ <h2>🛒 Buyer Market</h2>
+ <div id="market"></div>
+ <h3>🧺 Cart</h3>
+ <div id="cart"></div>
+ <button onclick="pay()">Pay with M‑Pesa</button><br><br>
+ <button onclick="logout()">Logout</button>
+</section>
+
+
+<section id="admin">
+ <h2>🧑‍💼 Admin Dashboard</h2>
+ <div id="adminProducts"></div>
+ <button onclick="logout()">Logout</button>
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
